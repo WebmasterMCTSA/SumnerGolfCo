@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1f4a30" />
+<title>Sumner Golf Co. — Private Golf Lessons in Stearns, KY</title>
+<meta name="description" content="Improve your game with Sumner Golf Co. Private 1-on-1 golf lessons in Stearns, KY. $20/hour or 5 lessons for $80. Call or text 606-516-9222." />
+<meta property="og:title" content="Sumner Golf Co. — Private Golf Lessons" />
+<meta property="og:description" content="Better Lessons. Better Golf. Better You. Private golf instruction in Stearns, KY." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --green-deep:  #1f4a30;
+    --green-mid:   #2e6442;
+    --green-soft:  #e8efe2;
+    --lime:        #b8db78;
+    --lime-strong: #9bc756;
+    --charcoal:    #1f2421;
+    --ink:         #2a312d;
+    --muted:       #6b7670;
+    --bg:          #f4efe6;
+    --bg-2:        #ece5d6;
+    --card:        #fbf8f2;
+    --line:        rgba(31, 74, 48, 0.10);
+    --line-strong: rgba(31, 74, 48, 0.18);
+    --shadow-sm:   0 1px 2px rgba(31, 74, 48, 0.04), 0 1px 3px rgba(31, 74, 48, 0.06);
+    --shadow-md:   0 4px 12px rgba(31, 74, 48, 0.06), 0 8px 24px rgba(31, 74, 48, 0.05);
+    --shadow-lg:   0 12px 32px rgba(31, 74, 48, 0.10), 0 20px 50px rgba(31, 74, 48, 0.08);
+    --r-sm: 10px;
+    --r-md: 14px;
+    --r-lg: 20px;
+    --r-xl: 28px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.65;
+    font-size: 16px;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  ::selection { background: var(--lime); color: var(--charcoal); }
+
+  .container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 22px; }
+
+  /* ===== TOP BAR ===== */
+  .topbar {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(244, 239, 230, 0.72);
+    backdrop-filter: saturate(160%) blur(14px);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 11px;
+    background: var(--green-deep); color: var(--lime);
+    display: grid; place-items: center;
+    font-family: 'Fraunces', serif; font-weight: 900; font-size: 19px;
+    box-shadow: var(--shadow-sm);
+    letter-spacing: -0.02em;
+  }
+  .brand-name { font-family: 'Fraunces', serif; font-size: 19px; letter-spacing: -0.01em; line-height: 1.05; }
+  .brand-name small {
+    display: block; font-family: 'Inter', sans-serif;
+    font-size: 10px; letter-spacing: 0.18em; color: var(--muted);
+    font-weight: 600; text-transform: uppercase; margin-top: 1px;
+  }
+  .topbar .call {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-weight: 600; font-size: 14px; color: var(--green-deep);
+    padding: 9px 14px; border-radius: 999px;
+    background: rgba(31, 74, 48, 0.06);
+    transition: background .2s ease;
+  }
+  .topbar .call:hover { background: rgba(31, 74, 48, 0.10); }
+  .topbar .call .ic { width: 14px; height: 14px; display: inline-block; }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    display: grid; align-items: center;
+    color: white;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 80px 0 60px;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0; z-index: -3;
+    background-color: var(--green-deep);
+    background-image:
+      linear-gradient(180deg, rgba(31,74,48,0.50) 0%, rgba(20,46,30,0.85) 100%),
+      url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAEsoM02JyFKnH6mEWq78rUP0l-WB5pKhweSkgBmDGj5i7F5qolNhWXbqzQ2VjPC1bTIDE_izrYE8kAPzjTrT28rCzbKS6QCrzGNZDZQM-Ju2qcL7xxkqoqOTTF26Ep9jqQ3SpbB=s2400');
+    background-position: center center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: auto, cover;
+  }
+  /* soft mesh glow */
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: -2;
+    background:
+      radial-gradient(45% 35% at 12% 18%, rgba(184,219,120,0.18), transparent 70%),
+      radial-gradient(60% 50% at 90% 100%, rgba(46,100,66,0.55), transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grain {
+    position: absolute; inset: 0; z-index: -1; opacity: 0.06; pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 14px; border-radius: 999px;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.92);
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  .eyebrow .dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--lime);
+    box-shadow: 0 0 0 4px rgba(184,219,120,0.25);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 4px rgba(184,219,120,0.25); }
+    50%     { box-shadow: 0 0 0 8px rgba(184,219,120,0.05); }
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-size: clamp(48px, 12vw, 84px);
+    line-height: 0.98;
+    margin: 22px 0 18px;
+    letter-spacing: -0.025em;
+  }
+  .hero h1 .accent {
+    background: linear-gradient(135deg, var(--lime) 0%, #d8ec9d 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: block;
+    font-style: italic;
+    font-weight: 700;
+  }
+  .hero p.lead {
+    font-size: 18px; max-width: 32ch;
+    color: rgba(255,255,255,0.88);
+    margin: 0 0 32px;
+    line-height: 1.55;
+  }
+  .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-meta {
+    margin-top: 36px; display: flex; gap: 22px; flex-wrap: wrap;
+    color: rgba(255,255,255,0.75); font-size: 13px;
+  }
+  .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+  .hero-meta .dot-sm { width: 5px; height: 5px; border-radius: 50%; background: var(--lime); }
+
+  /* ===== BUTTONS ===== */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 16px 24px; border-radius: 999px;
+    font-weight: 700; font-size: 15px; letter-spacing: 0.005em;
+    border: none; cursor: pointer;
+    transition: transform .18s ease, background .2s ease, box-shadow .2s ease;
+    min-height: 54px; white-space: nowrap;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary {
+    background: var(--lime); color: var(--charcoal);
+    box-shadow: 0 6px 18px rgba(184,219,120,0.45), inset 0 1px 0 rgba(255,255,255,0.4);
+  }
+  .btn-primary:hover { background: var(--lime-strong); box-shadow: 0 10px 28px rgba(155,199,86,0.45); }
+  .btn-ghost {
+    background: rgba(255,255,255,0.08); color: white;
+    border: 1px solid rgba(255,255,255,0.22);
+    backdrop-filter: blur(8px);
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.14); }
+  .btn-block { width: 100%; }
+  .btn .arrow { transition: transform .2s ease; }
+  .btn:hover .arrow { transform: translateX(3px); }
+
+  /* ===== STATS STRIP ===== */
+  .stats {
+    background: var(--green-deep);
+    color: white;
+    padding: 32px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    position: relative; overflow: hidden;
+  }
+  .stats::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(60% 80% at 50% 0%, rgba(184,219,120,0.10), transparent 70%);
+    pointer-events: none;
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; text-align: center;
+    position: relative;
+  }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 34px; font-weight: 800;
+    color: var(--lime); letter-spacing: -0.02em; line-height: 1;
+  }
+  .stat-label {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: rgba(255,255,255,0.70); margin-top: 6px;
+  }
+
+  /* ===== SECTION ===== */
+  section { padding: 88px 0; }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.05; margin: 0 0 14px; color: var(--green-deep); font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .section-title em {
+    font-style: italic; font-weight: 700; color: var(--green-mid);
+  }
+  .section-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; letter-spacing: 0.20em; text-transform: uppercase;
+    color: var(--green-mid); font-weight: 700; margin-bottom: 14px;
+  }
+  .section-kicker::before {
+    content: ""; width: 22px; height: 1px; background: var(--green-mid); display: inline-block;
+  }
+  .section-sub { color: var(--muted); max-width: 52ch; margin: 0 0 36px; font-size: 16px; }
+
+  /* ===== ABOUT / CHECKS ===== */
+  .check-list { display: grid; gap: 18px; padding: 0; margin: 0; list-style: none; }
+  .check-list li {
+    display: flex; gap: 16px; align-items: flex-start;
+    padding: 18px; border-radius: var(--r-md);
+    background: var(--card); border: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .check-list li:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .check {
+    flex: 0 0 32px; height: 32px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--lime), var(--lime-strong));
+    color: var(--charcoal);
+    display: grid; place-items: center; font-weight: 800;
+    margin-top: 1px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.4);
+  }
+  .check svg { width: 16px; height: 16px; }
+  .check-text strong {
+    display: block; color: var(--ink); font-weight: 700;
+    font-family: 'Fraunces', serif; font-size: 18px; letter-spacing: -0.01em;
+    margin-bottom: 2px;
+  }
+  .check-text span { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+
+  /* ===== PRICING ===== */
+  .pricing { background: var(--card); }
+  .pricing-grid {
+    display: grid; grid-template-columns: 1fr; gap: 18px;
+    margin-top: 28px;
+  }
+  @media (min-width: 640px) {
+    .pricing-grid { grid-template-columns: 1fr 1fr; gap: 22px; }
+  }
+  .price-card {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--r-xl);
+    padding: 32px 28px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .price-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .price-card.featured {
+    background: linear-gradient(160deg, var(--green-deep) 0%, #173a25 100%);
+    color: white; border-color: transparent;
+    box-shadow: var(--shadow-lg);
+  }
+  .price-card.featured::before {
+    content: ""; position: absolute; inset: 0; border-radius: var(--r-xl); pointer-events: none;
+    background: radial-gradient(80% 60% at 90% 0%, rgba(184,219,120,0.18), transparent 60%);
+  }
+  .price-card .tag {
+    position: absolute; top: -12px; right: 22px;
+    background: var(--lime); color: var(--charcoal);
+    font-size: 11px; font-weight: 800; letter-spacing: 0.12em;
+    padding: 7px 12px; border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(184,219,120,0.5);
+  }
+  .price-card h3 {
+    margin: 0 0 6px; font-family: 'Fraunces', serif; font-size: 22px;
+    font-weight: 700; letter-spacing: -0.01em;
+  }
+  .price-card .price {
+    font-family: 'Fraunces', serif;
+    font-size: 64px; font-weight: 900; line-height: 1; letter-spacing: -0.04em;
+    margin: 12px 0 4px;
+  }
+  .price-card.featured .price {
+    background: linear-gradient(135deg, var(--lime) 0%, #d8ec9d 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .price-card .per { font-size: 13px; color: var(--muted); }
+  .price-card.featured .per { color: rgba(255,255,255,0.7); }
+  .price-card ul { list-style: none; padding: 0; margin: 22px 0 24px; display: grid; gap: 10px; font-size: 14.5px; }
+  .price-card ul li { display: flex; align-items: center; gap: 10px; }
+  .price-card ul li::before {
+    content: ""; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--lime); flex: 0 0 18px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f2421' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>");
+    background-size: 12px; background-position: center; background-repeat: no-repeat;
+  }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials { background: var(--bg-2); }
+  .quotes { display: grid; gap: 18px; margin-top: 28px; }
+  @media (min-width: 720px) { .quotes { grid-template-columns: 1fr 1fr; } }
+  .quote {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg);
+    padding: 26px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .quote:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .quote::before {
+    content: "\201C";
+    position: absolute; top: -8px; left: 18px;
+    font-family: 'Fraunces', serif; font-size: 64px; line-height: 1;
+    color: var(--lime); font-weight: 900;
+  }
+  .stars { color: var(--lime-strong); letter-spacing: 3px; margin-bottom: 12px; font-size: 14px; }
+  .quote p { margin: 0 0 18px; font-size: 15.5px; color: var(--ink); line-height: 1.6; }
+  .quote .who { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 10px; }
+  .quote .who strong { color: var(--ink); font-weight: 700; }
+  .quote .who::before {
+    content: ""; width: 28px; height: 1px; background: var(--line-strong);
+  }
+
+  /* ===== BOOKING FORM ===== */
+  .booking { background: linear-gradient(180deg, var(--bg) 0%, var(--green-soft) 100%); }
+  .form-card {
+    background: var(--card); border-radius: var(--r-xl); padding: 32px 28px;
+    border: 1px solid var(--line); box-shadow: var(--shadow-md);
+  }
+  .field { display: grid; gap: 8px; margin-bottom: 18px; }
+  .field label {
+    font-size: 12.5px; font-weight: 600; color: var(--ink);
+    letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .field input, .field select, .field textarea {
+    font-family: inherit; font-size: 16px; color: var(--ink);
+    padding: 14px 16px; border-radius: var(--r-sm);
+    border: 1px solid var(--line-strong); background: white;
+    min-height: 52px;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--green-mid);
+    box-shadow: 0 0 0 4px rgba(184,219,120,0.25);
+  }
+  .field textarea { min-height: 100px; resize: vertical; line-height: 1.5; }
+  .pkg-grid { display: grid; gap: 12px; }
+  @media (min-width: 480px) { .pkg-grid { grid-template-columns: 1fr 1fr; } }
+  .pkg {
+    position: relative; cursor: pointer;
+    border: 2px solid var(--line-strong); border-radius: var(--r-md);
+    padding: 18px 20px; background: white;
+    display: grid; gap: 4px;
+    transition: border-color .15s ease, background .15s ease, transform .15s ease;
+  }
+  .pkg:hover { transform: translateY(-1px); }
+  .pkg input { position: absolute; opacity: 0; pointer-events: none; }
+  .pkg .pkg-title { font-weight: 700; font-size: 14px; color: var(--ink); }
+  .pkg .pkg-price {
+    font-family: 'Fraunces', serif; font-size: 28px; font-weight: 800;
+    color: var(--green-deep); letter-spacing: -0.02em; line-height: 1;
+  }
+  .pkg .pkg-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .pkg:has(input:checked) {
+    border-color: var(--green-deep);
+    background: var(--green-soft);
+    box-shadow: 0 4px 14px rgba(31,74,48,0.10);
+  }
+
+  /* ===== MAP ===== */
+  .map-section { background: var(--bg-2); }
+  .map-card {
+    margin-top: 24px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--r-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+  .map-frame {
+    width: 100%;
+    height: 320px;
+    border: 0;
+    display: block;
+    background: var(--green-soft);
+  }
+  @media (min-width: 640px) { .map-frame { height: 380px; } }
+  .map-foot {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 14px; flex-wrap: wrap;
+    padding: 18px 22px;
+    border-top: 1px solid var(--line);
+    background: var(--card);
+  }
+  .map-addr {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 14.5px;
+  }
+  .map-addr-ic {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--green-soft); color: var(--green-deep);
+    display: grid; place-items: center;
+    flex: 0 0 36px;
+  }
+  .map-addr-ic svg { width: 18px; height: 18px; }
+  .map-addr strong {
+    display: block; color: var(--ink); font-weight: 700;
+    font-family: 'Fraunces', serif; font-size: 16px; letter-spacing: -0.005em;
+  }
+  .map-addr span { color: var(--muted); font-size: 13px; }
+  .map-foot .btn {
+    min-height: 44px; padding: 10px 18px; font-size: 14px;
+    background: var(--green-deep); color: white;
+    box-shadow: 0 4px 12px rgba(31, 74, 48, 0.18);
+  }
+  .map-foot .btn:hover { background: var(--green-mid); }
+
+  /* ===== CONTACT BAR ===== */
+  .contact-bar {
+    background: var(--charcoal); color: white;
+    padding: 44px 0;
+  }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr; gap: 22px;
+  }
+  @media (min-width: 640px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+  .contact-item { display: flex; gap: 16px; align-items: center; }
+  .contact-icon {
+    width: 48px; height: 48px; flex: 0 0 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--lime), var(--lime-strong));
+    color: var(--charcoal);
+    display: grid; place-items: center;
+    box-shadow: 0 6px 16px rgba(184,219,120,0.30);
+  }
+  .contact-icon svg { width: 22px; height: 22px; }
+  .contact-item .label {
+    font-size: 11px; color: rgba(255,255,255,0.55);
+    letter-spacing: 0.20em; text-transform: uppercase;
+    margin-bottom: 2px;
+  }
+  .contact-item .value {
+    font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--green-deep); color: rgba(255,255,255,0.85);
+    padding: 32px 0 120px; text-align: center;
+    font-family: 'Fraunces', serif; font-size: 19px; font-style: italic;
+    letter-spacing: -0.005em;
+    position: relative; overflow: hidden;
+  }
+  footer::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(50% 100% at 50% 0%, rgba(184,219,120,0.08), transparent 70%);
+    pointer-events: none;
+  }
+  footer small {
+    display: block; margin-top: 12px;
+    font-family: 'Inter', sans-serif; font-style: normal; font-size: 12px;
+    color: rgba(255,255,255,0.45); letter-spacing: 0.08em;
+  }
+
+  /* ===== STICKY MOBILE CTA ===== */
+  .sticky-cta {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    padding: 14px 16px calc(14px + env(safe-area-inset-bottom));
+    background: linear-gradient(180deg, rgba(244,239,230,0) 0%, rgba(244,239,230,0.95) 35%);
+    pointer-events: none;
+  }
+  .sticky-cta .btn { pointer-events: auto; box-shadow: 0 14px 34px rgba(31,74,48,0.20); }
+  @media (min-width: 768px) { .sticky-cta { display: none; } }
+
+  /* small icons */
+  .ic { display: inline-block; vertical-align: -2px; }
+</style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Sumner Golf Co. home">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">Sumner Golf Co.<small>Stearns, KY</small></span>
+      </a>
+      <a href="tel:6065169222" class="call" aria-label="Call Sumner Golf Co.">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        606-516-9222
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-grain"></div>
+    <div class="container">
+      <span class="eyebrow"><span class="dot"></span>Now Booking · Spring 2026</span>
+      <h1>Better Golf<br/>Starts Here.<span class="accent">Better You.</span></h1>
+      <p class="lead">Private, one-on-one golf instruction with Tyler Sumner in Stearns, Kentucky. Real coaching for real improvement — every age, every level.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn btn-primary">
+          Book a Lesson
+          <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+       
+      </div>
+      <div class="hero-meta">
+        <span><span class="dot-sm"></span>1-on-1 sessions</span>
+        <span><span class="dot-sm"></span>All skill levels</span>
+        <span><span class="dot-sm"></span>Stearns, KY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div><div class="stat-num">Enter #</div><div class="stat-label">Lessons</div></div>
+        <div><div class="stat-num">Enter #</div><div class="stat-label">Students</div></div>
+        <div><div class="stat-num">Enter #</div><div class="stat-label">Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / WHAT YOU GET -->
+  <section>
+    <div class="container">
+      <div class="section-kicker">Private Golf Lessons</div>
+      <h2 class="section-title">Lessons that actually <em>move the needle</em>.</h2>
+      <p class="section-sub">Personalized instruction built around your swing, your goals, and the game you actually want to play. No fluff. No upsells. Just real coaching.</p>
+
+      <ul class="check-list">
+        <li>
+          <span class="check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span class="check-text"><strong>All skill levels welcome</strong><span>From first-timers to weekend hackers to single-digit handicaps.</span></span>
+        </li>
+        <li>
+          <span class="check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span class="check-text"><strong>Personalized instruction</strong><span>Your lesson plan is built around what's actually holding your game back.</span></span>
+        </li>
+        <li>
+          <span class="check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span class="check-text"><strong>Swing, short game &amp; confidence</strong><span>Improve where it matters most — and walk off the course playing your best.</span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-kicker">From Students</div>
+      <h2 class="section-title">Real coaching. <em>Real results.</em></h2>
+
+      <div class="quotes">
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <p>Coach broke down my swing in one lesson. Took 4 strokes off my handicap by month two. Honest, patient, and knows what he's talking about.</p>
+          <div class="who"><strong>Tony N.</strong> · Stearns, KY</div>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <p>I'd never held a club before. After the 5-lesson pack I was playing 9 holes with my dad and actually keeping score. Worth every dollar.</p>
+          <div class="who"><strong>Mason S.</strong> · Whitley City, KY</div>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <p>Been playing for 30 years. Thought I knew everything. Two lessons in and my short game is unrecognizable. Wish I'd called sooner.</p>
+          <div class="who"><strong>Collin C.</strong> · Somerset, KY</div>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <p>Brought my 11-year-old. He left smiling and asking when we could come back. That's a coach worth keeping around.</p>
+          <div class="who"><strong>Hannah B.</strong> · Monticello, KY</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="booking" id="book">
+    <div class="container">
+      <div class="section-kicker">Book Your Lesson</div>
+      <h2 class="section-title">Take the <em>first step</em>.</h2>
+      <p class="section-sub">Submit the form and you'll get a callback to confirm your date and time.</p>
+
+      <form class="form-card" action="mailto:bookings@sumnergolf.co" method="post" enctype="text/plain">
+        <div class="field">
+          <label>Choose a package</label>
+          <div class="pkg-grid">
+            <label class="pkg">
+              <input type="radio" name="package" value="single" checked />
+              <span class="pkg-title">Single Lesson</span>
+              <span class="pkg-price">$20</span>
+              <span class="pkg-note">1 hour session</span>
+            </label>
+            <label class="pkg">
+              <input type="radio" name="package" value="five_pack" />
+              <span class="pkg-title">5-Lesson Pack</span>
+              <span class="pkg-price">$80</span>
+              <span class="pkg-note">Save $20</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" />
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="(606) 555-0000" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email <span style="color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0;">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+        </div>
+
+        <div class="field">
+          <label for="skill">Skill level</label>
+          <select id="skill" name="skillLevel">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="focus">What do you want to work on?</label>
+          <select id="focus" name="focus">
+            <option value="full_swing">Full swing</option>
+            <option value="short_game">Short game</option>
+            <option value="putting">Putting</option>
+            <option value="course_strategy">Course strategy</option>
+            <option value="general">General improvement</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date">Preferred date</label>
+          <input id="date" name="preferredDate" type="date" required />
+        </div>
+
+        <div class="field">
+          <label for="time">Preferred time</label>
+          <select id="time" name="preferredTime">
+            <option>07:00AM</option><option>08:00AM</option><option>09:00AM</option>
+            <option>10:00AM</option><option>11:00AM</option><option>1:00PM</option>
+            <option>2:00PM</option><option>3:00PM</option><option>4:00PM</option>
+            <option>5:00PM</option><option>6:00PM</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="notes">Anything I should know? <span style="color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0;">(optional)</span></label>
+          <textarea id="notes" name="notes" placeholder="Goals, injuries, or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          Send Booking Request
+          <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section" id="find-us">
+    <div class="container">
+      <div class="section-kicker">Find Us</div>
+      <h2 class="section-title">Lessons at <em>Stearns Golf Course</em>.</h2>
+      <p class="section-sub">McCreary County's home course in Stearns, Kentucky. Tap the map for directions.</p>
+
+      <div class="map-card">
+        <iframe
+          class="map-frame"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Map to Stearns Golf Course, Stearns, KY 42647"
+          src="https://maps.google.com/maps?q=Stearns%20Golf%20Course%2C%20Stearns%2C%20KY%2042647&output=embed&z=14"
+          allowfullscreen></iframe>
+        <div class="map-foot">
+          <div class="map-addr">
+            <span class="map-addr-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <strong>Stearns Golf Course</strong>
+              <span>Stearns, KY 42647</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Stearns+Golf+Course%2C+Stearns%2C+KY+42647" target="_blank" rel="noopener" class="btn">
+            Get Directions
+            <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT BAR -->
+  <section class="contact-bar">
+    <div class="container">
+      <div class="contact-grid">
+        <a href="tel:6065169222" class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="label">Call or Text</div>
+            <div class="value">606-516-9222</div>
+          </div>
+        </a>
+        <a href="#find-us" class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="label">Lessons at</div>
+            <div class="value">Stearns Golf Course</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Better Lessons. Better Golf. Better You.
+    <small>© Sumner Golf Co.</small>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="sticky-cta">
+    <a href="#book" class="btn btn-primary btn-block">
+      Book a Lesson
+      <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+
+</body>
+</html>
